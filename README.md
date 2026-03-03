@@ -1,7 +1,10 @@
-Event Loop -> como promises rodam
-Escopo -> como CLOSURES funcionam
-GC -> CLOSURES que não vazam
-Errors -> Promises que falham
+Event Loop - como promises rodam 
+
+Escopo - como CLOSURES funcionam
+
+GC - CLOSURES que não vazam
+
+Errors - Promises que falham
 
 ### Modelo mental
 - Callback na ordem errada: EVENT LOOP
