@@ -1,4 +1,4 @@
-// Escopo é o contexto onde as variáveis e funções são acessíveis. Em JavaScript, existem dois tipos principais de escopo: global, função e bloco.
+// Escopo é o contexto onde as variáveis e funções são acessíveis. Em JavaScript, existem três tipos principais de escopo: global, função e bloco.
 
 // Escopo global -> é o escopo mais amplo, onde as variáveis e funções declaradas fora de qualquer função ou bloco de código são acessíveis em todo o programa. No caso abaixo, a variável 'x' é declarada no escopo global, tornando-a acessível em qualquer parte do código.
 var x = 10;
@@ -26,7 +26,7 @@ for(let i; i < 3; i++) {
 }
 // I = 0, I = 1, I = 2 <- Cada um tem seu próprio I
 
-// SCOPE CHAINING -> é o processo pelo qual o JavaScript procura por variáveis e funções em diferentes escopos, começando pelo escopo mais próximo e subindo para os escopos mais amplos até encontrar a variável ou função desejada. No caso abaixo, a função 'minhaFuncao' tem acesso à variável 'x' do escopo global, mas não tem acesso à variável 'y' do escopo de função, resultando em um erro de referência.
+// SCOPE CHAINING -> é o processo pelo qual o JavaScript procura por variáveis e funções em diferentes escopos, começando pelo escopo mais próximo e subindo para os escopos mais amplos até encontrar a variável ou função desejada. 
 const externa = "A";
 function primeiro() {
      const media = "B";
